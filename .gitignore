@@ -1,0 +1,11 @@
+# Simulation build outputs
+sim/*.vvp
+sim/*.vcd
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS metadata
+Thumbs.db
+.DS_Store
